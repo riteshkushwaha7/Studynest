@@ -44,7 +44,7 @@ export default function SignupForm() {
         alert('Check your email for the confirmation link!')
         router.push('/login')
       }
-    } catch (err) {
+    } catch {
       setError('An unexpected error occurred')
     } finally {
       setLoading(false)

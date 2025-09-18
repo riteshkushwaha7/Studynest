@@ -1,6 +1,6 @@
-import { type NextRequest, NextResponse } from 'next/server'
+import { NextResponse } from 'next/server'
 
-export async function middleware(request: NextRequest) {
+export async function middleware() {
   // Disable middleware for now - all authentication is client-side
   return NextResponse.next()
 }

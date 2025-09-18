@@ -29,7 +29,7 @@ export default function DashboardContent({ user }: DashboardContentProps) {
       } else {
         setError(data.error || 'Failed to fetch blocks')
       }
-    } catch (err) {
+    } catch {
       setError('Failed to fetch quiet blocks')
     } finally {
       setLoading(false)

@@ -29,7 +29,7 @@ export default function LoginForm() {
         router.push('/dashboard')
         router.refresh()
       }
-    } catch (err) {
+    } catch {
       setError('An unexpected error occurred')
     } finally {
       setLoading(false)
@@ -93,7 +93,7 @@ export default function LoginForm() {
 
           <div className="mt-6 text-center">
             <p className="text-gray-600">
-              Don't have an account?{' '}
+              Don&apos;t have an account?{' '}
               <a href="/signup" className="text-blue-600 hover:text-blue-700 font-semibold">
                 Sign up here
               </a>

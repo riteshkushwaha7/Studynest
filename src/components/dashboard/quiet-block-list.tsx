@@ -25,7 +25,7 @@ export default function QuietBlockList({ blocks, onBlockDeleted }: QuietBlockLis
       } else {
         alert(data.error || 'Failed to delete block')
       }
-    } catch (err) {
+    } catch {
       alert('Failed to delete block')
     } finally {
       setDeletingId(null)

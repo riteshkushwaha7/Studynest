@@ -41,7 +41,7 @@ export default function QuietBlockForm({ onBlockCreated }: QuietBlockFormProps) 
       } else {
         setError(data.error || 'Failed to create quiet block')
       }
-    } catch (err) {
+    } catch {
       setError('Failed to create quiet block')
     } finally {
       setLoading(false)
